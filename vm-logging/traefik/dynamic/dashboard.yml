@@ -1,0 +1,8 @@
+http:
+  routers:
+    traefik-dashboard:
+      rule: Host(`traefik-logging.local`)
+      entryPoints:
+        - websecure
+      tls: {}
+      service: api@internal

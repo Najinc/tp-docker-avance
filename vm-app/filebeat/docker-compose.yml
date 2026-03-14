@@ -1,0 +1,21 @@
+services:
+  filebeat:
+    image: docker.elastic.co/beats/filebeat:8.15.0
+    container_name: filebeat
+    user: root
+    restart: always
+    command: [ "filebeat", "-e", "--strict.perms=false" ]
+    environment:
+      LOGSTASH_HOST: ${LOGSTASH_HOST}
+      LOGSTASH_PORT: ${LOGSTASH_PORT}
+    volumes:
+      - ./filebeat.yml:/usr/share/filebeat/filebeat.yml:ro
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - traefik_default
+
+networks:
+  traefik_default:
+    external: true
+    name: ${TRAEFIK_NETWORK}

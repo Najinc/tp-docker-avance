@@ -1,0 +1,17 @@
+{
+  "clientId": "wordpress",
+  "name": "wordpress-oidc",
+  "enabled": true,
+  "protocol": "openid-connect",
+  "publicClient": false,
+  "secret": "CHANGE_ME_OIDC_CLIENT_SECRET",
+  "standardFlowEnabled": true,
+  "directAccessGrantsEnabled": false,
+  "serviceAccountsEnabled": false,
+  "redirectUris": [
+    "https://wp.local/wp-admin/admin-ajax.php?action=openid-connect-authorize"
+  ],
+  "webOrigins": [
+    "https://wp.local"
+  ]
+}

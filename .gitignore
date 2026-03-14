@@ -1,0 +1,26 @@
+# Environment files (keep examples only)
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Certificates and private material
+docs/ca/
+**/certs/*.key
+**/certs/*.crt
+**/certs/*.csr
+**/certs/*.srl
+**/certs/*.p12
+
+# Docker persistent data and logs
+**/data/
+**/logs/
+**/log/
+**/es_data/
+**/kuma_data/
+**/wp_data/
+**/db_data/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/

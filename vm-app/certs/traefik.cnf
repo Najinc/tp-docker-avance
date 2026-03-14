@@ -1,0 +1,21 @@
+[req]
+default_bits = 2048
+prompt = no
+default_md = sha256
+req_extensions = req_ext
+distinguished_name = dn
+
+[dn]
+C=FR
+O=TP-INFRA
+CN=traefik-app.local
+
+[req_ext]
+subjectAltName = @alt_names
+
+[alt_names]
+DNS.1 = traefik-app.local
+DNS.2 = vm1-app.local
+DNS.3 = wp.local
+DNS.4 = pma.local
+DNS.5 = keycloak.local

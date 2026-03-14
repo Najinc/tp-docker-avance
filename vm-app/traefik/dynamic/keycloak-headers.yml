@@ -1,0 +1,7 @@
+http:
+  middlewares:
+    keycloak-headers:
+      headers:
+        customRequestHeaders:
+          X-Forwarded-Proto: "https"
+          X-Forwarded-Host: "keycloak.local"
